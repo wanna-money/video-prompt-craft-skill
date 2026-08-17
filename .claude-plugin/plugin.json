@@ -1,0 +1,11 @@
+{
+  "name": "video-prompt-craft",
+  "version": "3.0.0",
+  "description": "Universal AI video prompt toolkit for Sora, Runway, Kling, Seedance, Vidu, Pika, and Wan. Three coordinated skills: video-storyboard (idea to narrative shot list via three-act/beat-sheet structure, scene value-change, shot language, and visual-intensity curve), video-prompt (shot list to platform-ready prompts with Seedance 2.0 syntax and per-platform tips), and video-review (multi-angle structural/shot-language/visual/consistency review). Distilled from six film craft classics on screenwriting, storyboarding, and visual storytelling.",
+  "author": {
+    "name": "wanna-money"
+  },
+  "repository": "https://github.com/wanna-money/video-prompt-craft-skill",
+  "license": "MIT",
+  "keywords": ["video", "prompt", "ai-video", "sora", "kling", "seedance", "runway", "storyboard", "screenwriting", "cinematography", "shot-list", "generative-video"]
+}
